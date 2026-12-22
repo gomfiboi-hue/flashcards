@@ -1,0 +1,15 @@
+/* What differs from the desktop app */
+#sync{font-size:14px;line-height:1.2;color:var(--dim);margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:220px}
+#sync.bad{color:var(--bad);font-weight:700}
+#sync:empty{display:none}
+#filepick{display:none}
+button,.sheet{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.study .face{overscroll-behavior:contain}
+/* The frame inside the Claude app does not say how tall the home bar is, so leave room for it. */
+@media(max-width:640px) and (hover:none){
+  :root{--nav:calc(54px + max(16px,env(safe-area-inset-bottom)))}
+  #nav{padding-bottom:max(16px,env(safe-area-inset-bottom))}
+  body.studying main{padding-bottom:max(18px,env(safe-area-inset-bottom))}
+  #top h1{flex:1 0 auto}
+  #sync{max-width:55vw}
+}
